@@ -10,6 +10,7 @@
 
 ## Technical Skills
 - Programming: Python and C
+- Client Systems Administration and Security
 - Operating Systems: Linux, Windows
 - Scripting: Bash, PowerShell
 - Networking: TCP/IP, DNS, VLAN
